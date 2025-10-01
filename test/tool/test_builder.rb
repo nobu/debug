@@ -18,7 +18,7 @@ module DEBUGGER__
       @method = m
       c = 'FooTest' if c.nil?
       c_upcase = c.sub(/(^[a-z])/) { Regexp.last_match(1).upcase }
-      if c_upcase.match? /(?i:t)est/
+      if c_upcase.match?(/(?i:t)est/)
         @class = c_upcase
       else
         @class = "#{c_upcase}Test"
@@ -48,7 +48,7 @@ module DEBUGGER__
     end
 
     def format_as_regexp
-      if index = @last_backlog.index { |l| l.match? /\(rdbg\)/ }
+      if index = @last_backlog.index { |l| l.match?(/\(rdbg\)/) }
         index += 2
       else
         index = 0
@@ -243,7 +243,7 @@ module DEBUGGER__
       @method = m
       c = 'FooTest' if c.nil?
       c_upcase = c.sub(/(^[a-z])/) { Regexp.last_match(1).upcase }
-      if c_upcase.match? /(?i:t)est/
+      if c_upcase.match?(/(?i:t)est/)
         @class = c_upcase
       else
         @class = "#{c_upcase}Test"
@@ -451,7 +451,7 @@ module DEBUGGER__
       @method = m
       c = 'FooTest' if c.nil?
       c_upcase = c.sub(/(^[a-z])/) { Regexp.last_match(1).upcase }
-      if c_upcase.match? /(?i:t)est/
+      if c_upcase.match?(/(?i:t)est/)
         @class = c_upcase
       else
         @class = "#{c_upcase}Test"
